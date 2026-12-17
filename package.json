@@ -1,0 +1,12 @@
+{
+  "name": "relic-veil",
+  "version": "1.0.0",
+  "description": "Relic Veil: Forest of Whispers - 3D Over-the-Shoulder Action Runner",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["game", "runner", "threejs", "webgl"],
+  "author": "Coding Expert",
+  "license": "MIT"
+}
